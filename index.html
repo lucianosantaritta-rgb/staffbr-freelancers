@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>StaffBR para freelancers · primeiros passos</title>
+<link rel="icon" href="https://staffbr.com/site_v2/assets/staffbr-logo-official.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green-500:#4ED4A0; --green-600:#38BC8A; --green-700:#1F9D6E; --green-100:#C9F4E0; --green-50:#E8FBF3;
+    --ink-950:#0B1410; --ink-900:#0F1A14; --ink-800:#14241D; --ink-400:#6B8678; --ink-300:#9CB1A5; --paper:#F7FAF8;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100vh;
+    font-family:'Mulish',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+    color:var(--paper);
+    background:radial-gradient(120% 70% at 50% -10%, #1C3329 0%, var(--ink-900) 45%, var(--ink-950) 100%);
+    display:flex; justify-content:center;
+    padding:32px 18px 28px;
+  }
+  main{width:100%; max-width:440px; display:flex; flex-direction:column; align-items:center; text-align:center}
+  .logo{height:44px; width:auto; margin:6px 0 22px}
+  h1{
+    font-family:'Inter Tight','Mulish',sans-serif; font-weight:700;
+    font-size:26px; line-height:1.2; margin:0 0 10px; letter-spacing:-.01em;
+  }
+  .sub{font-size:16px; line-height:1.5; color:#C7D6CE; margin:0 0 28px; max-width:34ch}
+  nav{width:100%; display:flex; flex-direction:column; gap:14px}
+  a.btn{
+    display:flex; align-items:center; gap:14px; width:100%;
+    text-decoration:none; text-align:left;
+    padding:16px 18px; border-radius:18px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(201,244,224,.18);
+    color:var(--paper);
+    transition:transform .15s ease, background .15s ease, border-color .15s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  a.btn:hover, a.btn:focus-visible{background:rgba(78,212,160,.12); border-color:rgba(78,212,160,.55); transform:translateY(-1px); outline:none}
+  a.btn:active{transform:translateY(0)}
+  a.btn.primary{background:linear-gradient(135deg,var(--green-500),var(--green-600)); border-color:transparent; color:var(--ink-950); box-shadow:0 10px 28px rgba(56,188,138,.28)}
+  a.btn.primary:hover, a.btn.primary:focus-visible{background:linear-gradient(135deg,#5BDDAA,var(--green-500))}
+  .ico{flex:0 0 44px; height:44px; border-radius:14px; display:flex; align-items:center; justify-content:center; background:rgba(11,20,16,.18)}
+  a.btn:not(.primary) .ico{background:rgba(78,212,160,.14)}
+  .ico svg{width:22px; height:22px}
+  .txt{flex:1; display:flex; flex-direction:column; gap:3px; min-width:0}
+  .lbl{font-family:'Inter Tight','Mulish',sans-serif; font-weight:700; font-size:17px; line-height:1.25}
+  .tag{font-size:13.5px; font-weight:600; opacity:.82}
+  .arrow{flex:0 0 auto; opacity:.7; font-size:20px; line-height:1}
+  footer{margin-top:34px; font-size:12.5px; line-height:1.6; color:var(--ink-300); max-width:36ch}
+  @media (min-width:480px){ h1{font-size:30px} body{padding-top:48px} }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="https://staffbr.com/site_v2/assets/staffbr-logo-white-official.png" alt="StaffBR">
+  <h1>StaffBR para freelancers · primeiros passos</h1>
+  <p class="sub">Seu cadastro foi confirmado. Veja como chegar à primeira vaga.</p>
+
+  <nav aria-label="Links">
+    <a class="btn primary" href="https://drive.google.com/file/d/1J2ECgpja0scz9ku3hX6ggooCWZ8RNjJh/view" target="_blank" rel="noopener">
+      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z" fill="currentColor" stroke="none"/></svg></span>
+      <span class="txt"><span class="lbl">Do cadastro até a primeira vaga</span><span class="tag">(Vídeo · 3 min)</span></span>
+      <span class="arrow" aria-hidden="true">›</span>
+    </a>
+
+    <a class="btn" href="https://staffbr.com/" target="_blank" rel="noopener">
+      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#4ED4A0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+      <span class="txt"><span class="lbl">Conhecer o site da StaffBR</span></span>
+      <span class="arrow" aria-hidden="true">›</span>
+    </a>
+
+    <a class="btn" href="https://www.instagram.com/staffbroficial/" target="_blank" rel="noopener">
+      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#4ED4A0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#4ED4A0" stroke="none"/></svg></span>
+      <span class="txt"><span class="lbl">Seguir no Instagram</span><span class="tag">(@staffbroficial)</span></span>
+      <span class="arrow" aria-hidden="true">›</span>
+    </a>
+  </nav>
+
+  <footer>StaffBr Intermediação e Tecnologia LTDA · CNPJ 66.168.628/0001-09 · contato@staffbr.com</footer>
+</main>
+</body>
+</html>
